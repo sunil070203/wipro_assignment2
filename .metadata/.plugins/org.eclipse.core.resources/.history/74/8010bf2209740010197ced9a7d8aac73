@@ -1,0 +1,8 @@
+
+
+public class QuizApplicationMonorepoApplication {
+	public static void main(String[] args) {
+		SpringApplication.run(QuizApplicationMonorepoApplication.class, args);
+	}
+
+}

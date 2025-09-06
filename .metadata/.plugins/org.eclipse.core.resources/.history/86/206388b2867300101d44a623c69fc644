@@ -1,0 +1,7 @@
+package com.sunil.quizapp.entity;
+import lombok.Data;8
+ 
+@Data
+public class QuestionWrapper {
+	
+}

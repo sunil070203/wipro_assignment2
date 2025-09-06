@@ -1,0 +1,5 @@
+package com.sunil.o2o;
+
+public interface UserRepository {
+
+}

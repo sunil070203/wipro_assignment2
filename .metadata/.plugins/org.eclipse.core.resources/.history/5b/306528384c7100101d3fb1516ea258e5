@@ -1,0 +1,28 @@
+package com.student.app.Controller;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
+import org.springframework.web.bind.annotation.GetMapping;
+
+import com.student.app.Service.StudentService;
+
+
+
+@Controller
+public class StudentController {
+
+	
+	private StudentService StudentService;
+	
+	public StudentController(StudentService StudentService) {
+		super();
+		this.StudentService = StudentService; 
+	}
+	
+	@GetMapping("/Students")
+	public String listStudents(Model model) {
+			model.addAttribute("Students",StudentService.getAllStudents());
+			return "Students"; 
+		
+	}
+}

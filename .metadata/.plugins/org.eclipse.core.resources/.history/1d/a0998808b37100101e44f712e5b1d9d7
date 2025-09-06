@@ -1,0 +1,5 @@
+package com.sunil.sms.repositary;
+
+public interface StudentRepository {
+
+}

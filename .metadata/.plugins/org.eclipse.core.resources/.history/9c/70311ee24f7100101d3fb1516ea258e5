@@ -1,0 +1,5 @@
+package com.student.app.Repository;
+
+public interface StudentRepositary {
+
+}

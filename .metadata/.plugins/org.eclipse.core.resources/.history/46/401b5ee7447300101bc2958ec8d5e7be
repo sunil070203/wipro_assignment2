@@ -1,0 +1,5 @@
+package com.sunil.quizapp.repository;
+
+public class StudentRepository {
+
+}

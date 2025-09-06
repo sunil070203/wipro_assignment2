@@ -1,0 +1,5 @@
+package com.sunil.quizapp.service;
+
+public class QuizService {
+
+}

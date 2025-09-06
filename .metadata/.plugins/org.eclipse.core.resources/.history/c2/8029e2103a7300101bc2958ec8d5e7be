@@ -1,0 +1,5 @@
+package com.sunil.rewstapi.entity;
+
+public class Student {
+
+}

@@ -1,0 +1,29 @@
+package com.student.app.Service.impl;
+
+import java.util.List;
+
+import org.springframework.stereotype.Service;
+
+import com.student.app.Entity.Student;
+import com.student.app.Repository.StudentRepositary;
+import com.student.app.Service.StudentService;
+
+
+@Service
+public class StudentServiceImpl implements StudentService{
+
+	
+	private StudentRepositary studentRepositary;
+	
+	public StudentServiceImpl(StudentRepositary StudentRepositary) {
+		super();
+		this.studentRepositary=StudentRepositary;
+	}
+	
+
+	@Override
+	public List<Student> getAllStudents() {
+		// TODO Auto-generated method stub
+		return studentRepositary.findAll();
+	}
+}

@@ -1,0 +1,5 @@
+package com.sunil.restapi.entity.copy;
+
+public class Student {
+
+}

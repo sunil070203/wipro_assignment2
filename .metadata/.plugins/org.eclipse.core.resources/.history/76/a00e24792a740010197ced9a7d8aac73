@@ -1,0 +1,14 @@
+package com.sunil.quizapp.entity;
+
+
+//import lombok.Data;
+//import lombok.RequiredArgsConstructor;
+//
+//@Data
+//@RequiredArgsConstructor
+
+//lombok issue
+public class Response {
+    private int id;
+    private String response;
+}
